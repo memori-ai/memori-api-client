@@ -1,5 +1,12 @@
 
 
+## [6.29.0](https://github.com/memori-ai/memori-api-client/compare/v6.28.0...v6.29.0) (2026-12-10)
+
+
+### Features
+
+* add tenant activity report functionality with API methods and types ([0961645](https://github.com/memori-ai/memori-api-client/commit/0961645518bf2f3502cf275c27577a68c6bd2ea2))
+
 ## [6.28.0](https://github.com/memori-ai/memori-api-client/compare/v6.27.0...v6.28.0) (2026-11-26)
 
 
