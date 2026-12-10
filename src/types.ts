@@ -1843,8 +1843,9 @@ export interface ProcessStatus {
    * - Import: for file import processes
    * - Analysis: for Deep Thought user/query analysis processes
    * - GovernanceExport: for tenant policy/governance ZIP generation
+   * - TenantActivityReport: for tenant activity report ZIP generation
    */
-  processType: 'Import' | 'Analysis' | 'GovernanceExport';
+  processType: 'Import' | 'Analysis' | 'GovernanceExport' | 'TenantActivityReport';
   /**
    * @type {string}
    * minLength: 1
@@ -1939,6 +1940,17 @@ export interface ProcessStatus {
 
 export interface GovernanceExportStatus extends ProcessStatus {
   processType: 'GovernanceExport';
+}
+
+export interface TenantActivityReportSpecs {
+  periodStart: string;
+  periodEnd: string;
+  onlyAdminUsers: boolean;
+  nonGiverSessions: boolean;
+}
+
+export interface TenantActivityReportStatus extends ProcessStatus {
+  processType: 'TenantActivityReport';
 }
 
 export interface ImportStatus extends ProcessStatus {

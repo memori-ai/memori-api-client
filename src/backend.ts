@@ -14,6 +14,7 @@ import tenant from './backend/tenant';
 import trustedApplication from './backend/trustedApplication';
 import governanceRules from './backend/governanceRules';
 import governanceExport from './backend/governanceExport';
+import tenantActivityReport from './backend/tenantActivityReport';
 
 const backendAPI = (apiUrl: string) => ({
   asset: asset(apiUrl),
@@ -33,6 +34,7 @@ const backendAPI = (apiUrl: string) => ({
   trustedApplication: trustedApplication(apiUrl),
   governanceRules: governanceRules(apiUrl),
   governanceExport: governanceExport(apiUrl),
+  tenantActivityReport: tenantActivityReport(apiUrl),
   ...asset(apiUrl),
   ...memori(apiUrl),
   ...userPwl(apiUrl),
@@ -49,6 +51,7 @@ const backendAPI = (apiUrl: string) => ({
   ...trustedApplication(apiUrl),
   ...governanceRules(apiUrl),
   ...governanceExport(apiUrl),
+  ...tenantActivityReport(apiUrl),
 });
 
 export default backendAPI;
